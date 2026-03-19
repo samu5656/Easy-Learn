@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Tailwind</title>
+</head>
+
+<body class="bg-gray-200 dark:bg-gray-900 dark:text-white overflow-hidden">
+    <!--Menu Bar-->
+    <div class="flex justify-between h-14 bg-blue-600 ">
+        <div class="text-3xl text-white m-2">Easy Learn</div>
+        <div class="space-x-4 p-4">
+            <a href="login.html" class="hover:bg-blue-200 hover:text-black rounded p-1 transition duration-300  ">Login</a>
+            <a href="index.html" class="hover:bg-blue-200 hover:text-black rounded p-1 transition duration-300 ">Home</a>
+        </div>
+
+    </div>
+
+    <!--Layout-->
+    <div class="flex">
+        <!--Side-Bar-->
+        <div class="w-50 bg-gray-600 h-screen">
+            <div class="hover:bg-gray-800 rounded p-2 m-2">Home</div>
+            <div class="hover:bg-gray-800 rounded p-2 m-2">Courses</div>
+            <div class="hover:bg-gray-800 rounded p-2 m-2">Dashboard</div>
+            <div class="hover:bg-gray-800 rounded p-2 m-2">Profile</div>
+        </div>
+
+        <!--Content-->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-x-8 ml-8 mt-8">
+                <!-- Card 1 -->
+                <div class="bg-gray-600 m-2 p-5 h-56 w-60 rounded-lg flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-lg font-bold">System Design</h2>
+                        <p class="text-sm mt-2">Learn scalable architecture and design patterns.</p>
+                    </div>
+                    <button class="mt-4 bg-blue-500 hover:bg-blue-600 hover:scale-105 transition duration-300 text-white py-2 rounded-md">
+                        Enroll Now
+                    </button>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-gray-600 m-2 p-5 h-56 w-60 rounded-lg flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-lg font-bold">HTML & CSS</h2>
+                        <p class="text-sm mt-2">Build responsive and modern UI designs.</p>
+                    </div>
+                    <button class="mt-4 bg-blue-500 hover:bg-blue-600 hover:scale-105 transition duration-300 text-white py-2 rounded-md">
+                        Enroll Now
+                    </button>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-gray-600 m-2 p-5 h-56 w-60 rounded-lg flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-lg font-bold">JavaScript</h2>
+                        <p class="text-sm mt-2">Master DOM, events, and async programming.</p>
+                    </div>
+                    <button class="mt-4 bg-blue-500 hover:bg-blue-600 hover:scale-105 transition duration-300 text-white py-2 rounded-md">
+                        Enroll Now
+                    </button>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-gray-600 m-2 p-5 h-56 w-60 rounded-lg flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-lg font-bold">React</h2>
+                        <p class="text-sm mt-2">Build dynamic apps using components.</p>
+                    </div>
+                    <button class="mt-4 bg-blue-500 hover:bg-blue-600 hover:scale-105 transition duration-300 text-white py-2 rounded-md">
+                        Enroll Now
+                    </button>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-gray-600 m-2 p-5 h-56 w-60 rounded-lg flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-lg font-bold">Java</h2>
+                        <p class="text-sm mt-2">Learn OOP and backend development.</p>
+                    </div>
+                    <button class="mt-4 bg-blue-500 hover:bg-blue-600 hover:scale-105 transition duration-300 text-white py-2 rounded-md">
+                        Enroll Now
+                    </button>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="bg-gray-600 m-2 p-5 h-56 w-60 rounded-lg flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-lg font-bold">C Programming</h2>
+                        <p class="text-sm mt-2">Understand low-level memory concepts.</p>
+                    </div>
+                    <button class="mt-4 bg-blue-500 hover:bg-blue-600 hover:scale-105 transition duration-300 text-white py-2 rounded-md">
+                        Enroll Now
+                    </button>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="bg-gray-600 m-2 p-5 h-56 w-60 rounded-lg flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-lg font-bold">C++</h2>
+                        <p class="text-sm mt-2">Focus on DSA and performance coding.</p>
+                    </div>
+                    <button class="mt-4 bg-blue-500 hover:bg-blue-600 hover:scale-105 transition duration-300 text-white py-2 rounded-md">
+                        Enroll Now
+                    </button>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="bg-gray-600 m-2 p-5 h-56 w-60 rounded-lg flex flex-col justify-between">
+                    <div>
+                        <h2 class="text-lg font-bold">MongoDB</h2>
+                        <p class="text-sm mt-2">Work with NoSQL databases efficiently.</p>
+                    </div>
+                    <button class="mt-4 bg-blue-500 hover:bg-blue-600 hover:scale-105 transition duration-300 text-white py-2 rounded-md">
+                        Enroll Now
+                    </button>
+                </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
